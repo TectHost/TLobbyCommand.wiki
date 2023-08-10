@@ -1,0 +1,1 @@
+To add or remove lobbies, just edit the `servers` list in the config.yml and put the names you gave to the lobbies in the `config.yml` of **Bungeecord**
